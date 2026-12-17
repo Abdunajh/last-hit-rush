@@ -53,12 +53,13 @@ npm test           # logic tests (Node built-in runner)
 ## Built with JetBrains tools
 
 Project structured for WebStorm + Junie from the first commit (`.idea/`,
-`.junie/` committed). Honest status as of this commit: the game code was
-authored with an AI coding assistant (Muse) directed by the author, and
-JetBrains IDE activation with the hackathon trial codes is the next step —
-the workflow story will be updated once the project is opened, run, and
-iterated inside WebStorm/Junie. No claim is made here that this commit was
-typed inside the IDE.
+`.junie/` committed). Honest status: the game code was authored with an AI
+coding assistant (Muse) directed by the author. The hackathon trial
+licenses (All Products Pack + AI Ultimate) were redeemed on 2026-12-17 and
+are active until 2027-02-17. The next step is a genuine WebStorm/Junie
+session — opening, running, and iterating on the project inside the IDE —
+and the workflow story will be updated with what actually happens there.
+No claim is made here that the existing commits were typed inside the IDE.
 
 ## License
 
