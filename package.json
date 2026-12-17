@@ -1,0 +1,1 @@
+{"description":"75-second mouse-only booth mini-game: click sky-creeps in the gold zone for perfect last hits.","license":"MIT","name":"last-hit-rush","private":true,"scripts":{"start":"python3 -m http.server 8321","test":"node --test"},"version":"0.1.0"}
