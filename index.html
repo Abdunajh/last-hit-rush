@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Hit Rush — 75-second booth mini-game</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b1e33; display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; display: block; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Last Hit Rush game canvas"></canvas>
+<script src="src/logic.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
