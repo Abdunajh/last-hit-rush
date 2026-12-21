@@ -56,10 +56,12 @@ Project structured for WebStorm + Junie from the first commit (`.idea/`,
 `.junie/` committed). Honest status: the game code was authored with an AI
 coding assistant (Muse) directed by the author. The hackathon trial
 licenses (All Products Pack + AI Ultimate) were redeemed on 2026-12-17 and
-are active until 2027-02-17. The next step is a genuine WebStorm/Junie
-session — opening, running, and iterating on the project inside the IDE —
-and the workflow story will be updated with what actually happens there.
-No claim is made here that the existing commits were typed inside the IDE.
+are active until 2027-02-17. On 2026-12-21 a genuine Junie CLI session
+(Junie 26.12.2, authenticated with the author's JetBrains account) reviewed
+`src/logic.js` and the test suite, added tempo phase-boundary tests
+(25s/50s/75s transitions), and ran `npm test` — 10/10 passing; that change
+is the commit "Add tempo phase boundary tests (Junie CLI session)".
+No claim is made here that the earlier commits were typed inside the IDE.
 
 ## License
 
