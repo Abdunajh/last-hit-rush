@@ -69,6 +69,16 @@ test('tempo rises every 25 seconds', () => {
   assert.ok(L.phaseAt(60).decoyChance > L.phaseAt(0).decoyChance);
 });
 
+test('tempo changes exactly at phase boundaries', () => {
+  assert.strictEqual(L.phaseAt(24.999), L.PHASES[0]);
+  assert.strictEqual(L.phaseAt(25), L.PHASES[1]);
+  assert.strictEqual(L.phaseAt(49.999), L.PHASES[1]);
+  assert.strictEqual(L.phaseAt(50), L.PHASES[2]);
+  assert.strictEqual(L.phaseAt(74.999), L.PHASES[2]);
+  assert.strictEqual(L.phaseAt(75), L.PHASES[2]);
+  assert.strictEqual(L.phaseAt(76), L.PHASES[2]);
+});
+
 test('leaderboard keeps top 8 sorted', () => {
   let board = [];
   for (let i = 0; i < 12; i++) board = L.addToLeaderboard(board, { name: 'P' + i, gold: i * 100, rank: 'C' });
